@@ -1,4 +1,4 @@
-package com.testing;
+package com.testNGCheck;
 
 import org.junit.AfterClass;
 import org.junit.Before;

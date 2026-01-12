@@ -15,11 +15,11 @@ import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 
 
 public class ReadEXxcelData_3 {
-
+/*
 	
 	public static String getParticularCellData(int rowValue,int columnValue) {
 	
-		public static void getAllData() {
+		public static void AllData() {
 			
 		public static void writeData() {
 			
@@ -44,13 +44,13 @@ public class ReadEXxcelData_3 {
 			writeData();
 		}
 			
-			
-			
-		}
-	}
-			
+		*/	
 			
 		}
+	
+			
+			
+		
 			
 			
 			

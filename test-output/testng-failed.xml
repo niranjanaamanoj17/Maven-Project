@@ -3,11 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.testing.CrossBrowserTesting">
+      <class name="com.testNGCheck.Depends_On_Method">
         <methods>
-          <include name="ChromeBrowser"/>
+          <include name="LoginPage"/>
+          <include name="SearchPage"/>
+          <include name="AddToCard"/>
         </methods>
-      </class> <!-- com.testing.CrossBrowserTesting -->
+      </class> <!-- com.testNGCheck.Depends_On_Method -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

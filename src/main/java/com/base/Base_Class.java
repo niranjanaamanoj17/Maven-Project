@@ -418,6 +418,8 @@ protected static void passinput1(WebElement element, String value) {
                 alert.sendKeys(text); 
             }
         } catch (Exception e) {
+            // Assert fail aagum munne error message print panni paarunga
+            System.out.println("Alert Exception: " + e.getMessage());
             Assert.fail("ERROR:UNABLE TO HANDLE ALERT");
         }
     }

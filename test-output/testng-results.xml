@@ -1,79 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="1" total="6" passed="5" failed="0" skipped="0">
+<testng-results ignored="3" total="8" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-10T17:46:24 IST" name="Suite" finished-at="2026-01-10T17:46:31 IST" duration-ms="7163">
+  <suite started-at="2026-01-12T13:03:13 IST" name="Suite" finished-at="2026-01-12T13:03:13 IST" duration-ms="107">
     <groups>
+      <group name="NON - VEG">
+        <method signature="Group_of_Grouping.Chicken()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" name="Chicken" class="com.testNGCheck.Group_of_Grouping"/>
+        <method signature="Group_of_Grouping.Fish()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" name="Fish" class="com.testNGCheck.Group_of_Grouping"/>
+      </group> <!-- NON - VEG -->
+      <group name="VEG">
+        <method signature="Group_of_Grouping.Dosa()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" name="Dosa" class="com.testNGCheck.Group_of_Grouping"/>
+        <method signature="Group_of_Grouping.Idly()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" name="Idly" class="com.testNGCheck.Group_of_Grouping"/>
+        <method signature="Group_of_Grouping.Poori()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" name="Poori" class="com.testNGCheck.Group_of_Grouping"/>
+      </group> <!-- VEG -->
     </groups>
-    <test started-at="2026-01-10T17:46:24 IST" name="Test" finished-at="2026-01-10T17:46:31 IST" duration-ms="7163">
-      <class name="com.testing.SimpleAnnotation">
-        <test-method is-config="true" signature="propertySetting()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="propertySetting" finished-at="2026-01-10T17:46:24 IST" duration-ms="14" status="PASS">
+    <test started-at="2026-01-12T13:03:13 IST" name="Test" finished-at="2026-01-12T13:03:13 IST" duration-ms="107">
+      <class name="com.testNGCheck.Group_of_Grouping">
+        <test-method signature="Chicken()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" started-at="2026-01-12T13:03:13 IST" name="Chicken" finished-at="2026-01-12T13:03:13 IST" duration-ms="12" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- propertySetting -->
-        <test-method is-config="true" signature="browserLaunch()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="browserLaunch" finished-at="2026-01-10T17:46:24 IST" duration-ms="1" status="PASS">
+        </test-method> <!-- Chicken -->
+        <test-method signature="Dosa()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" started-at="2026-01-12T13:03:13 IST" name="Dosa" finished-at="2026-01-12T13:03:13 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- browserLaunch -->
-        <test-method is-config="true" signature="urlLaunch()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="urlLaunch" finished-at="2026-01-10T17:46:24 IST" duration-ms="0" status="PASS">
+        </test-method> <!-- Dosa -->
+        <test-method signature="Fish()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" started-at="2026-01-12T13:03:13 IST" name="Fish" finished-at="2026-01-12T13:03:13 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- urlLaunch -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="login" finished-at="2026-01-10T17:46:24 IST" duration-ms="0" status="PASS">
+        </test-method> <!-- Fish -->
+        <test-method signature="Idly()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" started-at="2026-01-12T13:03:13 IST" name="Idly" finished-at="2026-01-12T13:03:13 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="login" finished-at="2026-01-10T17:46:24 IST" duration-ms="1" status="PASS">
+        </test-method> <!-- Idly -->
+        <test-method signature="Poori()[pri:0, instance:com.testNGCheck.Group_of_Grouping@1a677343]" started-at="2026-01-12T13:03:13 IST" name="Poori" finished-at="2026-01-12T13:03:13 IST" duration-ms="2" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- login -->
-        <test-method is-config="true" signature="login()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="login" finished-at="2026-01-10T17:46:24 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- login -->
-        <test-method signature="men()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="men" finished-at="2026-01-10T17:46:24 IST" duration-ms="10" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- men -->
-        <test-method signature="Kids()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="Kids" finished-at="2026-01-10T17:46:24 IST" duration-ms="7" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- Kids -->
-        <test-method signature="women()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="women" finished-at="2026-01-10T17:46:24 IST" duration-ms="4" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- women -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="logout" finished-at="2026-01-10T17:46:24 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logout -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="logout" finished-at="2026-01-10T17:46:24 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logout -->
-        <test-method is-config="true" signature="logout()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:24 IST" name="logout" finished-at="2026-01-10T17:46:24 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- logout -->
-        <test-method is-config="true" signature="browserClose()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:31 IST" name="browserClose" finished-at="2026-01-10T17:46:31 IST" duration-ms="1" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- browserClose -->
-        <test-method is-config="true" signature="terminateBrowser()[pri:0, instance:com.testing.SimpleAnnotation@41fecb8b]" started-at="2026-01-10T17:46:31 IST" name="terminateBrowser" finished-at="2026-01-10T17:46:31 IST" duration-ms="0" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- terminateBrowser -->
-      </class> <!-- com.testing.SimpleAnnotation -->
-      <class name="com.testing.CrossBrowserTesting">
-        <test-method signature="firefoxBrowser()[pri:0, instance:com.testing.CrossBrowserTesting@1e6454ec]" started-at="2026-01-10T17:46:24 IST" name="firefoxBrowser" finished-at="2026-01-10T17:46:31 IST" duration-ms="7119" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- firefoxBrowser -->
-        <test-method signature="ChromeBrowser()[pri:0, instance:com.testing.CrossBrowserTesting@1e6454ec]" started-at="2026-01-10T17:46:24 IST" name="ChromeBrowser" finished-at="2026-01-10T17:46:27 IST" duration-ms="3068" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- ChromeBrowser -->
-      </class> <!-- com.testing.CrossBrowserTesting -->
+        </test-method> <!-- Poori -->
+      </class> <!-- com.testNGCheck.Group_of_Grouping -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

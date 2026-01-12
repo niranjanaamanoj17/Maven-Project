@@ -1,4 +1,4 @@
-package com.testing;
+package com.testNGCheck;
 
 import org.testng.annotations.Ignore;
 import org.testng.annotations.Test;

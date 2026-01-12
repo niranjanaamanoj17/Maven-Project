@@ -21,12 +21,12 @@ WebElement element = driver.findElement(By.id("fruits"));
  element.click();
                
 // select dropdown
-selectOptions(element,"index","5");
+ dropDown(element,"index","5");
 		
 // Navigate to 
-NavigateTo("https://www.myntra.com/");
-NavigateTo("https://www.amazon.in/");
-navigate("back");
+navigateTo("https://www.myntra.com/");
+navigateTo("https://www.amazon.in/");
+navigateTo("back");
 		
 // Naviate to 
 driver.navigate().to("https://letcode.in/alert");
@@ -34,21 +34,20 @@ driver.navigate().to("https://letcode.in/alert");
 // Alert
 WebElement simple = driver.findElement(By.id("accept"));
 simple.click();
-  acceptAlert();
+handleAlert("accept", "");
 
 WebElement confirm = driver.findElement(By.id("confirm"));
 confirm.click();
-  confirmAlert();
+handleAlert("dismiss", "");
   
 WebElement Prompt = driver.findElement(By.id("prompt"));
-Prompt.click();
-promptAlert("I am an Automation Tester");
-acceptAlert();
+handleAlert("sendKeys", "Hello Sir"); // sendKeys anupuna text type aagum
+handleAlert("accept", "");
 
 // Action
 driver.navigate().to("https://letcode.in/test");
 WebElement btnclick = driver.findElement(By.xpath("(//a[@class=\"card-footer-item\"])[3]"));
-mouseAction(btnclick,"click");
+actionMethods(btnclick,"click");
 
 // Check Box
 driver.navigate().to("https://www.amazon.in/deals?ref_=nav_cs_gb");
